@@ -2,9 +2,11 @@
 
 Extended Native Controller Compattibility (ENCC for short), is a feature that requires using a SNAC7/SNAC8-capable adapter to play with up-to 2 native controllers simultaneously through the MiSTer User IO pins.
 
+There are more than 100 cores with ENCC support already available.
+
 When a core has ENCC support, you'll see a new option in the OSD menu called "UserIO Joystick" that allows playing with joysticks of Mega Drive/Genesis (DB9) or Neo-Geo/Supergun (DB15). This new feature is disabled by default, therefore you must enter the menu (F12) the first time to activate it and save the config if you want to keep it on for the next time.
 
-Cores with this feature are updated at the same rate as the official core, therefore, it preserves the same functionalities, and also adds the capability for connecting DB9 and DB15 joysticks.
+Cores with this feature are updated at the same rate as the official core, therefore, it preserves the same functionalities, and also adds the possibility for using DB9 and DB15 joysticks.
 
 For controlling everything with the UserIO Joysticks (including the OSD menu), is also needed to update the files: MiSTer and menu.rbf from the root of the SD card. The link to these files is here (download the latest release):
 
