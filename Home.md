@@ -18,7 +18,7 @@ Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
 
 # SNAC8
 
-The SNAC8 interface is like the official SNAC7 of the IO Board 6.1 but with an additional pin. Official IO Boards can be modded to be compatible with SNAC8 adapters, but there are also custom IO Boards being sold with built-in SNAC8 interface implemented through a DB9 connector.
+The SNAC8 interface is like the official SNAC7 of the IO Board 6.1 but with an additional pin. Official IO Boards can be modded to be compatible with SNAC8 adapters, but there are also [custom IO Boards](https://twitter.com/antoniovil/status/1217594511402184706/photo/4) being sold with built-in SNAC8 interface implemented through a DB9 connector.
 
 The adapters for Genesis and Neo-Geo/Supergun are open hardware and can be accessed here: https://github.com/antoniovillena/MiSTer_DB9/tree/master/Hardware
 
