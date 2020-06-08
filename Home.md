@@ -8,7 +8,7 @@ There are more than 100 cores with ENCC support already available. Jotego cores 
 
 Cores with this feature are updated at the same rate as the official core, therefore, it preserves the same functionalities, and also adds the possibility for using DB9 and DB15 joysticks.
 
-For using the UserIO Joysticks in the OSD menu too, you should also update the files MiSTer and menu.rbf from the root of the SD card. The link to these files is here (download the latest release):
+For using the UserIO Joysticks in the OSD menu too, you should also update the files MiSTer and menu.rbf from the root of the SD card. Here are the links for these (download the latest release):
 
 MiSTer_Main: https://github.com/Miguel-T80c/Main_MiSTer/tree/master/releases
 
