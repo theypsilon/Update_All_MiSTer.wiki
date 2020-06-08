@@ -20,9 +20,10 @@ Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
 
 The SNAC8 interface is like the official SNAC7 of the IO Board 6.1 but with an additional pin. Official IO Boards can be modded to be compatible with SNAC8 adapters, but there are also custom IO Boards being sold with built-in SNAC8 interface implemented through a DB9 connector.
 
-![Antonio Custom IOUSB Board, with DB9 port](https://www.antoniovillena.es/store/wp-content/uploads/2020/04/photo_2020-06-03_16-53-25.jpg)
-_This is the Antonio Custom IOUSB Board, with SNAC8-capable DB9 port_
-
 The adapters for Genesis and Neo-Geo/Supergun are open hardware and can be accessed here: https://github.com/antoniovillena/MiSTer_DB9/tree/master/Hardware
 
 The 2xDB9 adapter requires SNAC8, but for the 2xDB15 adapter SNAC7 is actually enough. Thus, this adapter is also compatible with the official IO Board 6.1 when using a USB3 connector.
+
+![DB15 Splitter USB3](https://www.antoniovillena.es/store/wp-content/uploads/2020/02/photo_2020-04-13_21-31-59.jpg)
+![DB15 Splitter DB9](https://www.antoniovillena.es/store/wp-content/uploads/2020/02/photo_2020-02-14_17-20-31.jpg)
+_DB15 splitter compatible with SNAC7-capable connectors_
