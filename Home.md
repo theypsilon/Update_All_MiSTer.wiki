@@ -10,9 +10,9 @@ Cores with this feature are updated at the same rate as the official core, there
 
 For using the UserIO Joysticks in the OSD menu too, you should also update the files MiSTer and menu.rbf from the root of the SD card. Here are the links for these (download the latest release):
 
-MiSTer_Main: https://github.com/Miguel-T80c/Main_MiSTer/tree/master/releases
+MiSTer_Main: https://github.com/MiSTer-DB9/Main_MiSTer/tree/master/releases
 
-Core Menu: https://github.com/Miguel-T80c/Menu_MiSTer/tree/master/releases
+Core Menu: https://github.com/MiSTer-DB9/Menu_MiSTer/tree/master/releases
 
 Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
 
