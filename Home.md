@@ -24,6 +24,5 @@ The adapters for Genesis and Neo-Geo/Supergun are open hardware and can be acces
 
 The 2xDB9 adapter requires SNAC8, but for the 2xDB15 adapter SNAC7 is actually enough. Thus, this adapter is also compatible with the official IO Board 6.1 when using a USB3 connector.
 
-![DB15 Splitter USB3](https://www.antoniovillena.es/store/wp-content/uploads/2020/02/photo_2020-04-13_21-31-59.jpg)
 ![DB15 Splitter DB9](https://www.antoniovillena.es/store/wp-content/uploads/2020/02/photo_2020-02-14_17-20-31.jpg)
 _DB15 splitter compatible with SNAC7-capable connectors_
