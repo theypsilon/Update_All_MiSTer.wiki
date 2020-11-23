@@ -18,7 +18,9 @@ Alternatively, you can get them automatically by just selecting the MiSTer-DB9 o
 
 ### How to control the OSD from a DB9 MegaDrive Gamepad
 
-Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
+* Start+C -> Show OSD menu
+* A -> Enter
+* B -> Esc
 
 # SNAC8 / DB9
 
