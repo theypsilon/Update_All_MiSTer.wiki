@@ -16,7 +16,7 @@ Core Menu: https://github.com/MiSTer-DB9/Menu_MiSTer/tree/master/releases
 
 Alternatively, you can get them automatically by just selecting the MiSTer-DB9 option in Update All's Settings Screen.
 
-### How to control the OSD from a DB9 MegaDrive Gamepad
+### How to control the OSD from a SEGA Mega Drive Gamepad connected via SNAC8 / DB9
 
 * Start+C -> Show OSD menu
 * A -> Enter
