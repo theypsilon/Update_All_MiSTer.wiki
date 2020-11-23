@@ -16,6 +16,8 @@ Core Menu: https://github.com/MiSTer-DB9/Menu_MiSTer/tree/master/releases
 
 Alternatively, you can get them automatically by just selecting the MiSTer-DB9 option in Update All's Settings Screen.
 
+### How to control the OSD from a DB9 MegaDrive Gamepad
+
 Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
 
 # SNAC8 / DB9
