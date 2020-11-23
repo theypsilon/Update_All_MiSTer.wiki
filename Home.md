@@ -8,15 +8,17 @@ There are more than 100 cores with ENCC support already available. Jotego cores 
 
 Cores with this feature are updated at the same rate as the official core, therefore, it preserves the same functionalities, and also adds the possibility of using DB9 and DB15 joysticks.
 
-For using the UserIO Joysticks in the OSD menu too, you should also update the files MiSTer and menu.rbf from the root of the SD card. Here are the links for these (download the latest release):
+For using the UserIO Joysticks in the OSD menu too, you should also update the files MiSTer and menu.rbf from the root of the SD card. If you want to get them manually, here are the links for these (download the latest release):
 
 MiSTer_Main: https://github.com/MiSTer-DB9/Main_MiSTer/tree/master/releases
 
 Core Menu: https://github.com/MiSTer-DB9/Menu_MiSTer/tree/master/releases
 
+Alternatively, you can get them automatically by just selecting the MiSTer-DB9 option in Update All's Settings Screen.
+
 Menu control from DB9 joystick: Start+C-> Show OSD menu | A-> Enter | B-> Esc
 
-# SNAC8
+# SNAC8 / DB9
 
 The SNAC8 interface is like the official SNAC7 of the IO Board 6.1 but with an additional pin. Official IO Boards are not compatible with SNAC8 adapters at this time, a mod might be possible for that, but there are also [custom IO Boards](https://twitter.com/antoniovil/status/1217594511402184706/photo/4) being sold with built-in SNAC8 interface implemented through a DB9 connector.
 
